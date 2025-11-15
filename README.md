@@ -208,9 +208,6 @@ You can modify these settings in `backend/ingest.py` and `backend/qa.py`:
 - [ ] Authentication and multi-user support
 - [ ] Advanced search filters
 
-## License
-
-This project is open source and available for personal and educational use.
 
 ## Contributing
 
