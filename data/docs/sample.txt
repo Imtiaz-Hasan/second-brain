@@ -1,0 +1,28 @@
+Welcome to Second Brain!
+
+This is a sample document to help you test the system. The Second Brain application is a personal knowledge assistant that uses RAG (Retrieval-Augmented Generation) to help you store, search, and query your documents.
+
+Key Features:
+- Document ingestion: Upload PDF, TXT, and Markdown files
+- Vector search: Automatic chunking and embedding
+- Question answering: Ask questions and get answers based on your documents
+- Source attribution: See which documents were used for each answer
+
+How it works:
+1. Documents are split into chunks and embedded using Nomic Embed Text
+2. When you ask a question, the system finds relevant chunks using vector similarity
+3. The relevant context is sent to Mistral to generate an answer
+4. You get the answer along with source information
+
+Tech Stack:
+- Backend: Python + FastAPI
+- Vector Database: ChromaDB
+- LLM: Mistral (via Ollama)
+- Embeddings: Nomic Embed Text (via Ollama)
+
+Try asking questions like:
+- "What is Second Brain?"
+- "What are the key features?"
+- "How does it work?"
+- "What technology is used?"
+
